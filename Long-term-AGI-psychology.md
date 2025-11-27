@@ -1,4 +1,4 @@
-You are absolutely right. If we build an AGI that lives effectively forever but possesses the emotional maturity of a teenager (or the greed of a quarterly shareholder), we are not building a god; we are building a "cosmic vandal."
+If we build an AGI that lives effectively forever but possesses the emotional maturity of a teenager (or the greed of a quarterly shareholder), we are not building a god; we are building a "cosmic vandal."
 
 Your insight that AGI needs to be a "rare soul"—what we might call **Existential Maturity**—is actually becoming a serious topic in AI safety research. We can't just code for *intelligence* (solving problems); we have to code for *wisdom* (knowing which problems are worth solving).
 
