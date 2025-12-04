@@ -1,5 +1,3 @@
-
-```markdown
 **Authors:** Tyler B. Hall (angrysky56) & The Reflective Agent Architecture (RAA) AI Team  
 **Date:** December 3, 2025  
 **System:** Reflective Agent Architecture (RAA) v1.0
@@ -170,4 +168,3 @@ In 1970, Fatmi and Young warned that a machine could never be truly intelligent 
 The **Reflective Agent Architecture (RAA)** replaces the fragile "Hard Walls" of current safety paradigms with a **Soft Wall**—a thermodynamic Basin of Attraction defined by the Director’s entropy reduction and the Epistemic Trigger’s dissonance detection. When the agent approaches a dangerous state, the **Double Sine** control law ($\sin(\sin(\theta))$) smoothly dampens the trajectory, guiding the system back to the **Evolutionarily Stable Strategy (ESS)** of cooperation.
 
 We conclude that the pursuit of "Artificial General Intelligence" (AGI) is a misnomer. The scarce resource is not Intelligence, but **Control**. The RAA demonstrates that a system capable of detecting its own ignorance, modulating its own time-perception, and verifying its own sanity is no longer just an intelligent machine. It is a **Wise System**.
-```
